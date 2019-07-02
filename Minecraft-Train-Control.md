@@ -1,1 +1,1 @@
-![10/10 MTC logo](https://imgur.com/a/IjzgB6H)
+![10/10 MTC logo](https://i.imgur.com/lwTVWc8.png)
