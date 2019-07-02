@@ -14,11 +14,63 @@ Basic Lua Skills: You can learn how to do it [here](http://www.computercraft.inf
 
 _This shows most of the possible indications that you can get while using MTC._
 
-When MTC is started, a speed limit will be set from the Speed Transmitter block, or wirelessly from a radio. There is also a "Next Speed Limit", which allows drivers to know what the next speed limit will be. If the coordinates for where it will be is defined, there will also be displayed the distance to that new speed limit. If the distance to the next speed limit goes under the current speed limit, the speed limit will go down, following the distance to the next one, until it reaches the next speed limit, creating a braking curve. 
+When MTC is started, a speed limit will be set from the Speed Transmitter block, or wirelessly from a radio. There is also a "Next Speed Limit", which allows drivers to know what the next speed limit will be. If the coordinates for where it will be is defined, there will also be displayed the distance to that new speed limit. If the distance to the next speed limit goes under the current speed limit, the speed limit will go down, following the distance to the next one, until it reaches the next speed limit, creating a braking curve. If the driver goes over the limit, it slows down the train to under the limit, to prevent overspeeding. This can be overriden using a keybind which you can change in the settings. 
+
+W-MTC is MTC but instead of using blocks, it is transmitted wirelessly from a computer. This kind of MTC allows automation in running trains, if the server allows it. It can only be used with most electric and some diesel trains. 
 
 The system can also allow stop points, for example a red signal or a mis-switched switch. The operation is similar to the next speed limit; the speed limit goes down if the distance to the stop point reaches it. It goes down until 10km/h, which is the highest speed the driver can go until it is changed by a speed update. 
 
 Station stops are like regular stops, except that they don't make the speed limit change and is used for automation with Wireless MTC (W-MTC).
 
+If you do not like the system altogether, it can be toggled with a keybind in the settings. This prevents you from having automation, and MTC speed updates. 
+
+## Implementation
+To use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
+
+Every block that is used must be activated. This is done by [wrapping the peripheral](https://computercraft.info/wiki/Peripheral.wrap) with the computer, and using the `activate()` function. It can be deactivated with `deactivate()`. 
+
+### Speed Transmitter
+
+`.setSpeed()` :
+This sets the speed limit for the transmitter in km/h. 
+
+Usage: 
+```lua
+speedTransmitter.setSpeed(60)
+```
 
 
+`.setNextSpeed()` :
+This sets the next speed limit for the transmitter in km/h. 
+
+Usage: 
+```lua
+speedTransmitter.setNextSpeed(60)
+```
+
+
+`.setNextX()` :
+This sets the X coordinate for the next speed limit. 
+
+Usage: 
+```lua
+speedTransmitter.setX(1341.4)
+```
+
+
+`.setNextY()` :
+This sets the Y coordinate for the next speed limit. 
+
+Usage: 
+```lua
+speedTransmitter.setY(70)
+```
+
+
+`.setNextZ()` :
+This sets the Z coordinate for the next speed limit. 
+
+Usage: 
+```lua
+speedTransmitter.setZ(2515.1)
+```
