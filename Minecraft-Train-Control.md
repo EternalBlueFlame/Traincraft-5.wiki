@@ -101,3 +101,74 @@ speedTransmitter.setZ(4313)
 
 ### MTC Transmitter
 This transmits MTC information to the train. 
+
+`.setMTCStatus()`
+This sets the MTC status for the transmitter.
+
+```lua
+mtcTransmitter.setMTCStatus(2)
+```
+
+### MTC Destination Receiver
+This gets the destination of the passing train. 
+
+`.getDestination()`
+This gets the destination of the train that is over it. (Returns String)
+
+```lua
+print(dreceiver.getDestination())
+```
+
+`.isTrainOverSensor()` 
+This checks if a train is over the sensor. It returns true when a train is over it, and false when there isn't.  
+
+```lua
+if dreceiver.isTrainOverSensor() then
+    print("The train is over the sensor!")
+else
+    print("The train is not over the sensor!")
+end
+```
+
+### MTC Receiver 
+
+`.getMTCLevel()`
+This gets the MTC level of the passing train. (Returns integer) 
+
+```lua
+print(receiver.getMTCLevel())
+```
+
+`.getMTCName()` 
+This gets the train name of the passing train. (Returns string)
+
+```lua
+print(receiver.getMTCName())
+```
+
+`.getMTCType()`
+This gets the train type of the passing train. (Returns string, eg electric, diesel)
+
+```lua
+print(receiver.getMTCType())
+```
+
+`.isTrainOverSensor()` 
+This checks if a train is over the sensor. It returns true when a train is over it, and false when there isn't.  
+
+```lua
+if dreceiver.isTrainOverSensor() then
+    print("The train is over the sensor!")
+else
+    print("The train is not over the sensor!")
+end
+```
+
+`.getTrainID()`
+This gets the train ID of the passing train. (Returns string)
+
+```lua
+print(receiver.getTrainID())
+```
+
+
