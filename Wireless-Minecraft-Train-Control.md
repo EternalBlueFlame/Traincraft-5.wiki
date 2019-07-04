@@ -83,6 +83,10 @@ print(radio.getSelfUUID())
 
 `.sendMessage(UUIDTo, message)` 
 Sends a message to the specified UUID. 
+```lua
+radio.sendMessage("someUUID", "hi!!")
+```
+
 `pdm_message` 
 **Event**, triggered when it gets a message from a train or another radio. 
 (in order) side, train's id, this UUID, message, system (system not used) 
