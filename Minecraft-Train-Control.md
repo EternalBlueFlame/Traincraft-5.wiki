@@ -16,7 +16,7 @@ _This shows most of the possible indications that you can get while using MTC._
 
 When MTC is started, a speed limit will be set from the Speed Transmitter block, or wirelessly from a radio. There is also a "Next Speed Limit", which allows drivers to know what the next speed limit will be. If the coordinates for where it will be is defined, there will also be displayed the distance to that new speed limit. If the distance to the next speed limit goes under the current speed limit, the speed limit will go down, following the distance to the next one, until it reaches the next speed limit, creating a braking curve. If the driver goes over the limit, it slows down the train to under the limit, to prevent overspeeding. This can be overriden using a keybind which you can change in the settings. 
 
-W-MTC is MTC but instead of using blocks, it is transmitted wirelessly from a computer. This kind of MTC allows automation in running trains, if the server allows it. It can only be used with most electric and some diesel trains. 
+W-MTC is MTC but instead of using blocks, it is transmitted wirelessly from a computer. This kind of MTC allows automation in running trains, if the server allows it. It can only be used with most electric and some diesel trains. There is more details [here.](https://github.com/EternalBlueFlame/Traincraft-5/wiki/Wireless-Minecraft-Train-Control)
 
 The system can also allow stop points, for example a red signal or a mis-switched switch. The operation is similar to the next speed limit; the speed limit goes down if the distance to the stop point reaches it. It goes down until 10km/h, which is the highest speed the driver can go until it is changed by a speed update. 
 
