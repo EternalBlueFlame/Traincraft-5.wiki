@@ -11,7 +11,7 @@ Basic Lua Skills: You can learn how to do it [here](http://www.computercraft.inf
 A way to parse JSON in ComputerCraft: For transmitting from the train to the computer, it uses JSON. There isn't any native support for it, however with APIs it is possible. Here is a good parser: [JSON API v2.0.1 for ComputerCraft](http://www.computercraft.info/forums2/index.php?/topic/5854-json-api-v201-for-computercraft/)
 ## Operation
 
-The system uses a UUID system for transmitting between trains. First, the train goes over a block that sends the server UUID to the train. It will first send an `attemptconnection` request to the server, as well as it's train level, and ID.
+The W-MTC system uses signal blocks for identifying where the train is, and the system uses a UUID system for transmitting between trains and radios. First, the train goes over a block that sends the server UUID to the train. It will first send an `attemptconnection` request to the server, as well as it's train level, and ID.
 
 ```json
 {"funct":"attemptconnection","trainType":"1"}
@@ -22,7 +22,40 @@ _The connection request to the server in JSON._
 [top, qgfe1, 47ba5d8c-a9af-420d-8dfc-2021d0833363, {"funct":"attemptconnection","trainType":"1"}, 0]
 ```
 _An example connection request in it's CC event form. (in order: side, trainid, thisuuid, message, system) (system not used)_
-## Implementation
-To use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
 
-Just like
+The `funct` at the start defines what the function is. The ones that the train use are: `startlevel2`, `attemptconnection`, and `update`.
+Once it is connected successfully, a `startlevel2` function should be sent to the train, as well as including the speed limit (`speedLimit`), the next speed limit (`nextSpeedLimit`) , if there is a stop point ahead (`endsoon`, boolean),  if there is a speed change ahead (`speedChange`, boolean), if there is a station stop ahead (`stationStopSoon`), and finally, the MTC Status. Please note that if speedChange, endSoon, or stationStopSoon is true, the X, Y, and Z coordinates **MUST** be specified or else you might get a ComputerCraft side error. 
+
+* speedChange: nextSpeedLimitChangeX, nextSpeedLimitChangeY, nextSpeedLimitChangeZ`
+* endSoon: `xStopPoint, yStopPoint, zStopPoint`
+* stationStopSoon: `xStationStop, yStationStop, zStationStop`
+```json
+{"funct":"startlevel2","nextSpeedLimit":0,"endSoon":false,"speedChange":false,"stationStopSoon":false,"mtcStatus":1,"speedLimit":90}
+```
+_An example `startlevel2` response to the train._
+
+Periodically, the train will send updates to the server letting it know what signal block it is in, the destination, and the train's level. 
+
+```json
+{"funct":"update","signalBlock":"TLS1","destination":"","trainLevel":"1"}
+```
+_The update from the train in JSON._
+
+```json
+{"xStationStop":"-354.50000","funct":"response","nextSpeedLimit":90,"speedChange":true,"endSoon":false,"stationStopSoon":true,"nextSpeedLimitChangeZ":"2163.80000","nextSpeedLimitChangeX":"-351.50000","mtcStatus":1,"nextSpeedLimitChangeY":"4.280","speedLimit":160,"yStationStop":"4.280","zStationStop":"1894.800000"}
+```
+_An example response from the server. In this example, it says that there is a station stop ahead, and a speed change ahead, as well as the X, Y, and Z coordinates for them._
+
+When the train is broke, or it exits a W-MTC area ( the mtcStatus being set to 0), the train sends a disconnect message to the server, letting it know that it has disconnected from that server.
+
+```json
+{"funct":"disconnect"}
+```
+_This is the disconnect message being sent from the train._
+
+Depending on the train, ATO or Automatic Train Control can be enabled and the train can drive itself. It abides by stop points, station stops, speed changes, and speed limits. ATO can be toggled with a keybind in the settings. It can be enforced for trains (if the train allows it), by adding `{"atoStatus" : "1"}` to your W-MTC responses. 
+
+## Implementation
+Just like standard MTC, to use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
+
+
