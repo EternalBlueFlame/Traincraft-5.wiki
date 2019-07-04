@@ -189,5 +189,7 @@ This gets the train ID of the passing train. (Returns string)
 ```lua
 print(receiver.getTrainID())
 ```
+## Need further help?
 
+If you are confused, try asking in the Traincraft Discord server. Someone or most likely me will be happy to answer. Happy coding 😄 
 
