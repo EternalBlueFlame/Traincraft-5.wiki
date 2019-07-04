@@ -114,6 +114,20 @@ This sets the MTC status for the transmitter.
 mtcTransmitter.setMTCStatus(2)
 ```
 
+`.setSignalBlock()` 
+Only used for **W-MTC**, sets the signal block that the train is in. 
+
+```lua
+mtcTransmitter.setSignalBlock("TTF-1")
+```
+
+`.setServerUUID()`
+Only used for **W-MTC**, sets the UUID for the server and attempts a connection. If `end` is used instead of a UUID, it will make the train terminate all connections with the server. 
+
+```lua
+mtcTransmitter.setServerUUID("47ba5d8c-a9af-420d-8dfc-2021d0833363")
+```
+
 ### MTC Destination Receiver
 This gets the destination of the passing train. 
 
