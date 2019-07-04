@@ -22,6 +22,11 @@ The system can also allow stop points, for example a red signal or a mis-switche
 
 Station stops are like regular stops, except that they don't make the speed limit change and is used for automation with Wireless MTC (W-MTC).
 
+The MTC status are for the status of the system. It is as follows:
+ * 0 = Inactive
+ * 1 = Active
+ * 2 = Ending Soon
+
 If you do not like the system altogether, it can be toggled with a keybind in the settings. This prevents you from having automation, and MTC speed updates. 
 
 ## Implementation
@@ -30,11 +35,11 @@ To use the system, ComputerCraft must be installed, or else the blocks won't sho
 Every block that is used must be activated. This is done by [wrapping the peripheral](https://computercraft.info/wiki/Peripheral.wrap) with the computer, and using the `activate()` function. It can be deactivated with `deactivate()`. 
 
 ### Speed Transmitter
+This transmits the speed information to the train. 
 
 `.setSpeed()` :
 This sets the speed limit for the transmitter in km/h. 
 
-Usage: 
 ```lua
 speedTransmitter.setSpeed(60)
 ```
@@ -43,7 +48,6 @@ speedTransmitter.setSpeed(60)
 `.setNextSpeed()` :
 This sets the next speed limit for the transmitter in km/h. 
 
-Usage: 
 ```lua
 speedTransmitter.setNextSpeed(60)
 ```
@@ -52,16 +56,13 @@ speedTransmitter.setNextSpeed(60)
 `.setNextX()` :
 This sets the X coordinate for the next speed limit. 
 
-Usage: 
 ```lua
 speedTransmitter.setX(1341.4)
 ```
 
-
 `.setNextY()` :
 This sets the Y coordinate for the next speed limit. 
 
-Usage: 
 ```lua
 speedTransmitter.setY(70)
 ```
@@ -70,7 +71,33 @@ speedTransmitter.setY(70)
 `.setNextZ()` :
 This sets the Z coordinate for the next speed limit. 
 
-Usage: 
 ```lua
 speedTransmitter.setZ(2515.1)
 ```
+### Stop Point Transmitter
+This transmits the stop point information to the train. 
+
+`.setNextX()` :
+This sets the X coordinate for the next speed limit. 
+
+```lua
+speedTransmitter.setX(431.3)
+```
+
+`.setNextY()` :
+This sets the Y coordinate for the next speed limit. 
+
+```lua
+speedTransmitter.setY(72)
+```
+
+
+`.setNextZ()` :
+This sets the Z coordinate for the next speed limit. 
+
+```lua
+speedTransmitter.setZ(4313)
+```
+
+### MTC Transmitter
+This transmits MTC information to the train. 
