@@ -20,6 +20,11 @@ W-MTC is MTC but instead of using blocks, it is transmitted wirelessly from a co
 
 The system can also allow stop points, for example a red signal or a mis-switched switch. The operation is similar to the next speed limit; the speed limit goes down if the distance to the stop point reaches it. It goes down until 10km/h, which is the highest speed the driver can go until it is changed by a speed update. 
 
+![MTC information screen](https://i.imgur.com/6rnLzQR.png)
+_The Minecraft Train Control Setup screen._
+
+The Minecraft Train Control Setup screen allows you to change the ID of your train. It is not necessary, as it is generated automatically when you spawn the train. Changing the train level may change what speed limits you get, because you can set it up for you to get a different speed limit depending on the level. And finally, the destination is for Railcraft routing, and for other things. Getting the destination with MTC uses Destination Receiver blocks. 
+
 Station stops are like regular stops, except that they don't make the speed limit change and is used for automation with Wireless MTC (W-MTC).
 
 The MTC status are for the status of the system. It is as follows:
