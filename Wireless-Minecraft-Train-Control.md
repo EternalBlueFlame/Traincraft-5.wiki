@@ -58,4 +58,39 @@ Depending on the train, ATO or Automatic Train Control can be enabled and the tr
 ## Implementation
 Just like standard MTC, to use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
 
+### W-MTC Wireless Radio (known internally as pdmInstructionBlock) 
 
+`.activate()` 
+Activates the radio. 
+
+```lua
+radio.activate()
+```
+
+`.deactivate()` 
+Deactivates the radio. 
+
+```lua
+radio.deactivate()
+```
+
+`.getSelfUUID()` 
+Gets the UUID of the radio. This is randomly generated when the block is placed. It can be long at times, so in the log of the game it is posted there as well. 
+
+```lua
+print(radio.getSelfUUID())
+```
+
+`.sendMessage(UUIDTo, message)` 
+Sends a message to the specified UUID. 
+`pdm_message` 
+**Event**, triggered when it gets a message from a train or another radio. 
+(in order) side, train's id, this UUID, message, system (system not used) 
+```lua
+[top, qgfe1, 47ba5d8c-a9af-420d-8dfc-2021d0833363, {"funct":"update","signalBlock":"TLS1","destination":"","trainLevel":"1"}, 1]
+```
+_Example._
+
+## Need further help?
+
+If you are confused, try asking in the Traincraft Discord server. Someone or most likely me will be happy to answer. Happy coding 😄 
