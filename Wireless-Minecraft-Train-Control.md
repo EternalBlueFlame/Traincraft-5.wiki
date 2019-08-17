@@ -53,7 +53,6 @@ When the train is broke, or it exits a W-MTC area ( the mtcStatus being set to 0
 ```
 _This is the disconnect message being sent from the train._
 
-Depending on the train, ATO or Automatic Train Control can be enabled and the train can drive itself. It abides by stop points, station stops, speed changes, and speed limits. ATO can be toggled with a keybind in the settings. It can be enforced for trains (if the train allows it), by adding `{"atoStatus" : "1"}` to your W-MTC responses. 
 
 ## Implementation
 Just like standard MTC, to use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
@@ -91,9 +90,20 @@ radio.sendMessage("someUUID", "hi!!")
 **Event**, triggered when it gets a message from a train or another radio. 
 (in order) side, train's id, this UUID, message, system (system not used) 
 ```lua
-[top, qgfe1, 47ba5d8c-a9af-420d-8dfc-2021d0833363, {"funct":"update","signalBlock":"TLS1","destination":"","trainLevel":"1"}, 1]
+[top, qgfe1, 47ba5d8c-a9af-420d-8dfc-2021d0833363, {"funct":"update","signalBlock":"TLS1","destina
+tion":"","trainLevel":"1"}, 1]
 ```
 _Example._
+## Automatic Train Operation
+Depending on the train, ATO or Automatic Train Control can be enabled and the train can drive itself. It abides by stop points, station stops, speed changes, and speed limits. ATO can be toggled with a keybind in the settings. It can be enforced for trains (if the train allows it), by adding `{"atoStatus" : "1"}` to your W-MTC responses. 
+
+### startrun 
+`startrun` can be added to W-MTC responses to start a train after it has been stopped at a station, allowing for automation. 
+~~recycled from the previous one lul
+```lua
+[top, qgfe1, 47ba5d8c-a9af-420d-8dfc-2021d0833363, {"funct":"update","signalBlock":"TLS1","destina
+tion":"","trainLevel":"1", "startrun" : true}, 1]
+```
 
 ## Need further help?
 
