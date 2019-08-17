@@ -98,11 +98,10 @@ _Example._
 Depending on the train, ATO or Automatic Train Control can be enabled and the train can drive itself. It abides by stop points, station stops, speed changes, and speed limits. ATO can be toggled with a keybind in the settings. It can be enforced for trains (if the train allows it), by adding `{"atoStatus" : "1"}` to your W-MTC responses. 
 
 ### startrun 
-`startrun` can be added to W-MTC responses to start a train after it has been stopped at a station, allowing for automation. 
-~~recycled from the previous one lul
+`startrun` can be added to `funct` to start a train after it has been stopped at a station, allowing for automation. 
+~~recycled from the previous one lul~~
 ```lua
-[top, qgfe1, 47ba5d8c-a9af-420d-8dfc-2021d0833363, {"funct":"update","signalBlock":"TLS1","destina
-tion":"","trainLevel":"1", "startrun" : true}, 1]
+{"funct":"startrun","nextSpeedLimit":0,"endSoon":false,"speedChange":false,"stationStopSoon":false,"mtcStatus":1,"speedLimit":90}
 ```
 
 ## Need further help?
