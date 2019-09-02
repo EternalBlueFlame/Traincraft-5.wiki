@@ -10,6 +10,7 @@ Basic Lua Skills: You can learn how to do it [here](http://www.computercraft.inf
 
 A way to parse JSON in ComputerCraft: For transmitting from the train to the computer, it uses JSON. There isn't any native support for it, however with APIs it is possible. Here is a good parser: [JSON API v2.0.1 for ComputerCraft](http://www.computercraft.info/forums2/index.php?/topic/5854-json-api-v201-for-computercraft/)
 ## Operation
+Depending on the train, W-MTC support will be already avaliable, however if not there is a craftable item so that it can be used with the W-MTC system. Place the Wireless Transmitter item into the first slot of the train's inventory and it will make it have support.
 
 The W-MTC system uses signal blocks for identifying where the train is, and the system uses a UUID system for transmitting between trains and radios. First, the train goes over a block that sends the server UUID to the train. It will first send an `attemptconnection` request to the server, as well as it's train level, and ID.
 
