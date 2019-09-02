@@ -57,7 +57,7 @@ _This is the disconnect message being sent from the train._
 ## Implementation
 Just like standard MTC, to use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
 
-### W-MTC Wireless Radio (known internally as pdmInstructionBlock) 
+### W-MTC Wireless Radio (known internally as pdmInstructionBlock. wirelessMTCRadio in version 021) 
 
 `.activate()` 
 Activates the radio. 
@@ -86,7 +86,7 @@ Sends a message to the specified UUID.
 radio.sendMessage("someUUID", "hi!!")
 ```
 
-`pdm_message` 
+`pdm_message` ( `radio_message in 021`) 
 **Event**, triggered when it gets a message from a train or another radio. 
 (in order) side, train's id, this UUID, message, system (system not used) 
 ```lua
