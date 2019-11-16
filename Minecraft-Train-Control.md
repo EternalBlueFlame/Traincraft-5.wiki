@@ -32,6 +32,8 @@ The MTC status are for the status of the system. It is as follows:
  * 1 = Active
  * 2 = Ending Soon
 
+A train level is a number that indicates what kind of train this is. This can vary from railroad to railroad, so try to check what levels they define for what kind of train.
+
 If you do not like the system altogether, it can be toggled with a keybind in the settings. This prevents you from having automation, and MTC speed updates. 
 
 ## Implementation
