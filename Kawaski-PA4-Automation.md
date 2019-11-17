@@ -2,6 +2,8 @@ As an attempt to bring full automation to Traincraft before the rewrite, the Kaw
 
 I was originally going to add the Peach Driverless Metro but that will take too much time and is kind of complicated, so I've decided that these trains can be driven with W-MTC and be able to turn around and go the other way.
 
+Soon, automated trains will be able to  have a timetable stored on the trains, and other nifty features that makes it more cool. Not now, we must wait for the rewrite..
+
 ## Requirements
 
 ComputerCraft. You can get the latest 1.7.10 version [here.](https://minecraft.curseforge.com/projects/computercraft/files/2269339)
