@@ -10,6 +10,7 @@ Basic Lua Skills: You can learn how to do it [here](http://www.computercraft.inf
 
 A way to parse JSON in ComputerCraft: For transmitting from the train to the computer, it uses JSON. There isn't any native support for it, however with APIs it is possible. Here is a good parser: [JSON API v2.0.1 for ComputerCraft](http://www.computercraft.info/forums2/index.php?/topic/5854-json-api-v201-for-computercraft/)
 
+You knowing actually how to use W-MTC: There is a whole page for that [here.](https://github.com/EternalBlueFlame/Traincraft-5/wiki/Wireless-Minecraft-Train-Control)
 ## Switchover
 
 Switchover simply switches to the other Kawaski PA4 on the end of the consist, makes that one attempt a connection, then disables the one that initiated the switchover. 
