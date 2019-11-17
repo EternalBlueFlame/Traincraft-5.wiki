@@ -104,7 +104,10 @@ Depending on the train, ATO or Automatic Train Control can be enabled and the tr
 ```lua
 {"funct":"startrun","nextSpeedLimit":0,"endSoon":false,"speedChange":false,"stationStopSoon":false,"mtcStatus":1,"speedLimit":90}
 ```
-
+### message
+`message` can be used to send a simple message to the person that is riding the train (if they are). 
+```lua
+{"funct":"message", "themessage" : "Bruh"}
 ## Need further help?
 
 If you are confused, try asking in the Traincraft Discord server. Someone or most likely me will be happy to answer. Happy coding 😄 
