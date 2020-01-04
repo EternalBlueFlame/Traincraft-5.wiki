@@ -1,0 +1,2 @@
+# Guide: How to MTC (and a basic ComputerCraft Tutorial) 
+Hello! This guide is for people who want to use MTC, but don't know how to. But also people who have no idea to use ComputerCraft! This will be a very basic tutorial, they actually have a good one
