@@ -1,5 +1,7 @@
 # Examples: MTC Speed Transmitter
 
+The Speed Limit transmitter tells the person (or train itself) what the speed limit and next speed limit, as well as where it will be at.
+
 ## Requirements
 
 ComputerCraft. You can get the latest 1.7.10 version [here.](https://minecraft.curseforge.com/projects/computercraft/files/2269339)
@@ -12,7 +14,7 @@ Not required for this setup, but for this example, the computer is located right
 In this example, the computer sets the speed limit for the speed transmitter as 60, and the next speed limit to 0.
 
 ```lua
-local speedTransmitter = peripheral.find("info_transmitter_speed")
+local speedTransmitter = peripheral.find("info_transmitter_speed") -- Finds a speed transmitter attached to the computer
 local speedLimit = 60 -- The speed limit for the passing train
 local nextSpeedLimit = 0 -- The next speed limit for the passing train
 
@@ -25,7 +27,7 @@ speedTransmitter.activate() -- Activates the speed transmitter so trains passing
 In this example, the next speed limit is 30, and coordinates that it will switch to is at X 45, Y 64, and Z 54.
 
 ```lua
-local speedTransmitter = peripheral.find("info_transmitter_speed")
+local speedTransmitter = peripheral.find("info_transmitter_speed") -- Finds a speed transmitter attached to the computer
 local speedLimit = 60 -- The speed limit for the passing train
 local nextSpeedLimit = 0 -- The next speed limit for the passing train
 
@@ -41,7 +43,7 @@ speedTransmitter.activate() -- Activates the speed transmitter so trains passing
 In this example, the speed limit is 60, but is switched to 15 if there is a redstone input on the left side of the computer.
 
 ```lua
-local speedTransmitter = peripheral.find("info_transmitter_speed")
+local speedTransmitter = peripheral.find("info_transmitter_speed") -- Finds a speed transmitter attached to the computer
 local speedLimit = 60 -- The speed limit for the passing train
 local nextSpeedLimit = 0 -- The next speed limit for the passing train
 
