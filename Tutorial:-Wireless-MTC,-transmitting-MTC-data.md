@@ -1,4 +1,4 @@
-# Tutorial: Wireless Minecraft Train Control, and it's Radio
+# Tutorial: Wireless MTC, transmitting MTC data
 
 Wireless Minecraft Train Control is more complicated than standard MTC, but it allows for wireless data communication, self-driving trains, and fewer cables. So come learn how to use it, right here...
 
