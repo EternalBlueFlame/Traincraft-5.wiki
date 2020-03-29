@@ -18,7 +18,9 @@ When MTC is started, a speed limit will be set from the Speed Transmitter block,
 
 W-MTC is MTC but instead of using blocks, it is transmitted wirelessly from a computer. This kind of MTC allows automation in running trains, if the server allows it. It can only be used with most electric and some diesel trains. There is more details [here.](https://github.com/EternalBlueFlame/Traincraft-5/wiki/Wireless-Minecraft-Train-Control)
 
-The system can also allow stop points, for example a red signal or a mis-switched switch. The operation is similar to the next speed limit; the speed limit goes down if the distance to the stop point reaches it. It goes down until 10km/h, which is the highest speed the driver can go until it is changed by a speed update. 
+Lines can be set by default to not enforce speed limits by using `.enforceSpeedLimits(true / false)` for regular MTC, or by sending `enforceSpeedLimits = false` with W-MTC.
+
+The system can also allow stop points, for example a red signal or a mis-switched switch. The operation is similar to the next speed limit; the speed limit goes down if the distance to the stop point reaches it. It goes down until 40km/h, which is the highest speed the driver can go until it is changed by a speed update. 
 
 ![MTC information screen](https://i.imgur.com/6rnLzQR.png)
 _The Minecraft Train Control Setup screen._
