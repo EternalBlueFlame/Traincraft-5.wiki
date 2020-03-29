@@ -12,6 +12,23 @@ A way to parse JSON in ComputerCraft: For transmitting from the train to the com
 ## Operation
 Depending on the train, W-MTC support will be already avaliable, however if not there is a craftable item so that it can be used with the W-MTC system. Place the Wireless Transmitter item into the first slot of the train's inventory and it will make it have support.
 
+W-MTC supported trains:
+* SD-40
+* BP-4
+* Class 66
+* BR 185
+* CD 151
+* DD35A 
+* ICE 1
+* High Speed Train
+* E 103
+* V60
+* CD 742
+* VL10
+* Tram
+* IC4
+* SD70
+
 The W-MTC system uses signal blocks for identifying where the train is, and the system uses a UUID system for transmitting between trains and radios. First, the train goes over a block that sends the server UUID to the train. It will first send an `attemptconnection` request to the server, as well as it's train level, and ID.
 
 ```json
@@ -97,6 +114,12 @@ tion":"","trainLevel":"1"}, 1]
 _Example._
 ## Automatic Train Operation
 Depending on the train, ATO or Automatic Train Control can be enabled and the train can drive itself. It abides by stop points, station stops, speed changes, and speed limits. ATO can be toggled with a keybind in the settings. It can be enforced for trains (if the train allows it), by adding `{"atoStatus" : "1"}` to your W-MTC responses. 
+
+ATO Supported Trains:
+* High Speed Locomotive
+* Kawaski PA4 
+* ICE1
+* IC4
 
 ### startrun 
 `startrun` can be added to `funct` to start a train after it has been stopped at a station, allowing for automation. 
