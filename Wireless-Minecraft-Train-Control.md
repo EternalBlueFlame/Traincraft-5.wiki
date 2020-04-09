@@ -42,7 +42,9 @@ _The connection request to the server in JSON._
 _An example connection request in it's CC event form. (in order: side, trainid, thisuuid, message, system) (system not used)_
 
 The `funct` at the start defines what the function is. The ones that the train use are: `startlevel2`, `attemptconnection`, and `update`.
-Once it is connected successfully, a `startlevel2` function should be sent to the train, as well as including the speed limit (`speedLimit`), the next speed limit (`nextSpeedLimit`) , if there is a stop point ahead (`endsoon`, boolean),  if there is a speed change ahead (`speedChange`, boolean), if there is a station stop ahead (`stationStopSoon`), and finally, the MTC Status. Please note that if speedChange, endSoon, or stationStopSoon is true, the X, Y, and Z coordinates **MUST** be specified or else you might get a ComputerCraft side error. 
+Once it is connected successfully, a `startlevel2` function should be sent to the train, as well as including the speed limit (`speedLimit`), the next speed limit (`nextSpeedLimit`) , if there is a stop point ahead (`endsoon`, boolean),  if there is a speed change ahead (`speedChange`, boolean), if there is a station stop ahead (`stationStopSoon`), and finally, the MTC Status. 
+
+Please note that if speedChange, endSoon, or stationStopSoon is true, the X, Y, and Z coordinates **MUST** be specified or else you might get a ComputerCraft side error. (fixed in latest version)
 
 * speedChange: nextSpeedLimitChangeX, nextSpeedLimitChangeY, nextSpeedLimitChangeZ`
 * endSoon: `xStopPoint, yStopPoint, zStopPoint`
