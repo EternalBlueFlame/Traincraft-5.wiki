@@ -1,11 +1,14 @@
 # Minecraft Train Control
 Minecraft Train Control (MTC) is a system designed to prevent overspeeding using blocks that transmit speed information, where to stop ahead, as well as station stops. It can also be used for automation of trains.
 
-At the moment, it is designed to be an addition to a signaling system; you will still have to do the back end. Also, ComputerCraft is required. In the future these will no longer be the case.
+At the moment, it is designed to be an addition to a signaling system; you will still have to do the back end. Also, ComputerCraft is required, and in 023+, OpenComputers is supported. In the future these will no longer be the case.
 
 ## Requirements
 
 ComputerCraft. You can get the latest 1.7.10 version [here.](https://minecraft.curseforge.com/projects/computercraft/files/2269339)
+
+(or)
+OpenComputers. You can download it [here.](https://www.curseforge.com/minecraft/mc-mods/opencomputers)
 
 Basic Lua Skills: You can learn how to do it [here](http://www.computercraft.info/wiki/Tutorials).
 
@@ -39,9 +42,11 @@ A train level is a number that indicates what kind of train this is. This can va
 If you do not like the system altogether, it can be toggled with a keybind in the settings. This prevents you from having automation, and MTC speed updates. 
 
 ## Implementation
-To use the system, ComputerCraft must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
+To use the system, ComputerCraft or OpenComputers must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
 
 Every block that is used must be activated. This is done by [wrapping the peripheral](https://computercraft.info/wiki/Peripheral.wrap) with the computer, and using the `activate()` function. It can be deactivated with `deactivate()`. 
+
+In OpenComputers, you need to get the UUID of the peripheral,`require("component")`, then proxy it by `thing = component.proxy("UUID")`.
 
 ### Speed Transmitter
 This transmits the speed information to the train. 
