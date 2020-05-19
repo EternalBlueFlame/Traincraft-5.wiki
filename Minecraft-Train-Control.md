@@ -1,7 +1,7 @@
 # Minecraft Train Control
 Minecraft Train Control (MTC) is a system designed to prevent overspeeding using blocks that transmit speed information, where to stop ahead, as well as station stops. It can also be used for automation of trains.
 
-At the moment, it is designed to be an addition to a signaling system; you will still have to do the back end. Also, ComputerCraft is required, and in 023+, OpenComputers is supported. In the future these will no longer be the case.
+At the moment, it is designed to be an addition to a signaling system; you will still have to do the back end. Also, ComputerCraft is required, and in 022+, OpenComputers is supported. In the future these will no longer be the case.
 
 ## Requirements
 
@@ -28,7 +28,7 @@ The system can also allow stop points, for example a red signal or a mis-switche
 ![MTC information screen](https://i.imgur.com/6rnLzQR.png)
 _The Minecraft Train Control Setup screen._
 
-The Minecraft Train Control Setup screen allows you to change the ID of your train. It is not necessary, as it is generated automatically when you spawn the train. Changing the train level may change what speed limits you get, because you can set it up for you to get a different speed limit depending on the level. And finally, the destination is for Railcraft routing, and for other things. Getting the destination with MTC uses Destination Receiver blocks. 
+The Minecraft Train Control Setup screen allows you to change the ID of your train. It is not necessary, as it is generated automatically when you spawn the train. Changing the train level may change what speed limits you get, because you can set it up for you to get a different speed limit depending on the level. And finally, the destination is for Railcraft routing,  or for use with MTC Destination Receiver blocks.  Getting the destination with MTC uses Destination Receiver blocks. 
 
 Station stops are like regular stops, except that they don't make the speed limit change and is used for automation with Wireless MTC (W-MTC).
 
@@ -39,14 +39,14 @@ The MTC status are for the status of the system. It is as follows:
 
 A train level is a number that indicates what kind of train this is. This can vary from railroad to railroad, so try to check what levels they define for what kind of train.
 
-If you do not like the system altogether, it can be toggled with a keybind in the settings. This prevents you from having automation, and MTC speed updates. 
+If you do not like the system altogether, it can be toggled with a keybind in the settings. This prevents you from having automation, and advance speed limit systems. 
 
 ## Implementation
 To use the system, ComputerCraft or OpenComputers must be installed, or else the blocks won't show up in the creative menu or can't be crafted.
 
 Every block that is used must be activated. This is done by [wrapping the peripheral](https://computercraft.info/wiki/Peripheral.wrap) with the computer, and using the `activate()` function. It can be deactivated with `deactivate()`. 
 
-In OpenComputers, you need to get the UUID of the peripheral,`require("component")`, then proxy it by `thing = component.proxy("UUID")`.
+In OpenComputers, you need to get the UUID of the peripheral, put `require("component")` at the top of your code, then proxy it by `thing = component.proxy("theUUID")`.
 
 ### Speed Transmitter
 This transmits the speed information to the train. 
