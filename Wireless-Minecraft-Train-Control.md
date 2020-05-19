@@ -6,9 +6,13 @@ Wireless Minecraft Train Control (or W-MTC for short) is like it's standard MTC 
 
 ComputerCraft. You can get the latest 1.7.10 version [here.](https://minecraft.curseforge.com/projects/computercraft/files/2269339)
 
+(or)
+OpenComputers. You can download it [here.](https://www.curseforge.com/minecraft/mc-mods/opencomputers)
+
 Basic Lua Skills: You can learn how to do it [here](http://www.computercraft.info/wiki/Tutorials).
 
-A way to parse JSON in ComputerCraft: For transmitting from the train to the computer, it uses JSON. There isn't any native support for it, however with APIs it is possible. Here is a good parser: [JSON API v2.0.1 for ComputerCraft](http://www.computercraft.info/forums2/index.php?/topic/5854-json-api-v201-for-computercraft/)
+A way to parse JSON in ComputerCraft or OpenComputers: For transmi[JSON API v2.0.1 for ComputerCraft](http://www.computercraft.info/forums2/index.php?/topic/5854-json-api-v201-for-computercraft/)
+
 ## Operation
 Depending on the train, W-MTC support will be already avaliable, however if not there is a craftable item so that it can be used with the W-MTC system. Place the Wireless Transmitter item into the first slot of the train's inventory and it will make it have support.
 
